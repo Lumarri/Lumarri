@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">David · Lumarri</title>
+  <desc id="desc">Una bitácora de código, seguridad y ciencia. Verde bosque, oro, líneas de mapa, montañas y una Trifuerza geométrica inspirada en The Legend of Zelda.</desc>
+  <defs>
+    <clipPath id="rounded"><rect width="1280" height="360" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="1280" height="360" fill="#F5EFDE"/>
+    <g fill="none" stroke="#E2D9BD" stroke-width="1.5">
+      <path d="M 836 -20 C 786 44 914 75 850 137 S 804 246 884 266 S 901 339 846 383"/>
+      <path d="M 868 -20 C 818 44 946 75 882 137 S 836 246 916 266 S 933 339 878 383"/>
+      <path d="M 900 -20 C 850 44 978 75 914 137 S 868 246 948 266 S 965 339 910 383"/>
+      <path d="M 1210 -20 C 1141 35 1250 86 1201 132 S 1167 230 1231 247 S 1248 335 1191 383"/>
+      <path d="M 1242 -20 C 1173 35 1282 86 1233 132 S 1199 230 1263 247 S 1280 335 1223 383"/>
+    </g>
+    <rect x="16" y="16" width="1248" height="328" rx="8" fill="none" stroke="#C9BC93" stroke-width="1"/>
+    <path d="M 40 64 V 40 H 64 M 1216 40 H 1240 V 64 M 40 296 V 320 H 64 M 1216 320 H 1240 V 296" fill="none" stroke="#80601F" stroke-width="1.5"/>
+    <path d="M 66 64 L 72 58 L 78 64 L 72 70 Z" fill="#80601F"/>
+    <text x="94" y="70" fill="#80601F" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="4">BITÁCORA DE LUMARRI</text>
+    <text x="62" y="166" fill="#223B2A" font-family="Georgia, 'Times New Roman', serif" font-size="82" letter-spacing="1">David</text>
+    <text x="66" y="211" fill="#4D604A" font-family="'Segoe UI', Arial, sans-serif" font-size="25">Una bitácora de código, seguridad y ciencia.</text>
+    <path d="M 66 248 H 380 M 402 248 H 750" stroke="#A3946A" stroke-width="1"/>
+    <path d="M 385 248 L 391 242 L 397 248 L 391 254 Z" fill="#80601F"/>
+    <text x="66" y="287" fill="#80601F" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="0.8">PYTHON  /  CLOUD SECURITY  /  COMPUTACIÓN CUÁNTICA</text>
+    <circle cx="1052" cy="170" r="108" fill="#EAE3CA" stroke="#C9BC93" stroke-width="1"/>
+    <circle cx="1052" cy="170" r="96" fill="none" stroke="#A3946A" stroke-width="1" stroke-dasharray="1 10"/>
+    <g fill="#80601F">
+      <path d="M 1052 92 L 1012 161 H 1092 Z"/>
+      <path d="M 1012 161 L 972 230 H 1052 Z"/>
+      <path d="M 1092 161 L 1052 230 H 1132 Z"/>
+    </g>
+    <path d="M 916 295 L 949 269 L 976 286 L 1003 254 L 1045 293 L 1088 260 L 1118 284 L 1148 267 L 1188 295" fill="none" stroke="#A3946A" stroke-width="1.5"/>
+    <g fill="#80601F">
+      <path d="M 924 72 L 927 80 L 935 83 L 927 86 L 924 94 L 921 86 L 913 83 L 921 80 Z"/>
+      <path d="M 1184 214 L 1186 220 L 1192 222 L 1186 224 L 1184 230 L 1182 224 L 1176 222 L 1182 220 Z"/>
+    </g>
+  </g>
+</svg>
