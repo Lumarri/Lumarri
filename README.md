@@ -1,80 +1,49 @@
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/sheikah/hyrule-movil-noche.webp">
-  <source media="(max-width: 767px)" srcset="assets/sheikah/hyrule-movil-dia.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sheikah/hyrule-noche.webp">
-  <img src="assets/sheikah/hyrule-dia.webp" alt="David (@Lumarri). Ingeniería de software, ciberseguridad, Python y simulación científica. La Espada Maestra descansa sobre un pedestal sheikah frente al castillo de Hyrule." width="1200">
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/editorial/portada-movil-oscura.webp">
+  <source media="(max-width: 767px)" srcset="assets/editorial/portada-movil-clara.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/portada-oscura.webp">
+  <img src="assets/editorial/portada-clara.webp" width="1200" alt="David · @Lumarri. Software, seguridad y ciencia.">
 </picture>
 
-<p align="center">
-  <a href="#proyectos"><img src="assets/sheikah/enlace-proyectos.svg" width="109" alt="Proyectos"></a>
-  <a href="#inventario-técnico"><img src="assets/sheikah/enlace-inventario.svg" width="110" alt="Inventario técnico"></a>
-  <a href="#rutas-de-exploración"><img src="assets/sheikah/enlace-rutas.svg" width="84" alt="Rutas de exploración"></a>
-</p>
-
-<a name="proyectos"></a>
-
-<picture>
-  <source media="(max-width: 767px)" srcset="assets/sheikah/proyectos-movil.webp">
-  <img src="assets/sheikah/proyectos.webp" alt="Proyectos" width="1200">
-</picture>
-
-<p align="center">
-  <a href="https://github.com/Lumarri/Aiocyb"><img src="assets/sheikah/proyecto-aiocyb.webp" width="394" alt="Aiocyb. Academia sin conexión para aprender redes, Linux y defensa con casos prácticos. Dart, Flutter."></a>
-  <a href="https://github.com/Lumarri/GeoBusiness-Workspace"><img src="assets/sheikah/proyecto-geobusiness.webp" width="394" alt="GeoBusiness. Explora comercios de Lima con datos de OpenStreetMap y consultas por distancia. Python, FastAPI, TypeScript, PostGIS."></a>
-  <a href="https://github.com/Lumarri/fisica-dinamica"><img src="assets/sheikah/proyecto-dynamis.webp" width="394" alt="DYNAMIS 2. Laboratorio de física para simular péndulos, sistemas caóticos y una barrera cuántica. Python, NumPy, SciPy, PySide6."></a>
-  <a href="https://github.com/Lumarri/lumar-academy-releases"><img src="assets/sheikah/proyecto-academy.webp" width="394" alt="Lumar Academy. Matemáticas, física y computación en Android, con teoría y ejercicios guiados. Versiones y documentación públicas."></a>
-  <a href="https://github.com/Lumarri/atlas-de-hyrule"><img src="assets/sheikah/proyecto-atlas.webp" width="394" alt="Atlas de Hyrule. Guía de Breath of the Wild para localizar tesoros y marcar hallazgos sin conexión. Android, Mapa interactivo."></a>
-  <a href="https://github.com/Lumarri/ControlWiiv"><img src="assets/sheikah/proyecto-controlwiiv.webp" width="394" alt="ControlWiiv. Convierte un móvil Android en mando para Cemu con controles táctiles y giroscopio. Dart, Flutter, DSU."></a>
-</p>
-
-<a name="inventario-técnico"></a>
-
-<picture>
-  <source media="(max-width: 767px)" srcset="assets/sheikah/inventario-movil.webp">
-  <img src="assets/sheikah/inventario.webp" alt="Inventario técnico. Python y ciencia — Python · NumPy · SciPy · Matplotlib · PySide6. APIs y datos — FastAPI · PostgreSQL · PostGIS · Docker. Interfaces — Dart · Flutter · TypeScript · React." width="1200">
-</picture>
+Uso Python para explorar datos y simular sistemas físicos. En Android, desarrollo herramientas para aprender ciberseguridad y recorrer mapas sin conexión.
 
 <a name="rutas-de-exploración"></a>
 
-<picture>
-  <source media="(max-width: 767px)" srcset="assets/sheikah/rutas-movil.webp">
-  <img src="assets/sheikah/rutas.webp" alt="Rutas de exploración. Áreas de interés. Seguridad en la nube — Identidad, permisos y configuración segura. Ciberseguridad — Redes, Linux, criptografía y defensa. Python — Automatización, APIs y cálculo científico. Computación cuántica — Circuitos, algoritmos y simulación. Ingeniería de software — APIs, aplicaciones móviles y de escritorio." width="1200">
-</picture>
+**Áreas de interés** · `Seguridad en la nube` `Computación cuántica`
 
-<p align="center">
-  <a href="https://github.com/Lumarri?tab=repositories"><img src="assets/sheikah/enlace-repositorios.svg" width="224" alt="Explorar todos los repositorios públicos de Lumarri"></a>
+<a name="inventario-técnico"></a>
+
+## Tecnologías
+
+<!-- Iconos de Simple Icons (https://simpleicons.org). -->
+<p>
+  <a href="https://github.com/Lumarri/GeoBusiness-Workspace/blob/main/backend/pyproject.toml"><img src="assets/editorial/tag-python.svg" height="34" alt="Python"></a>
+  <a href="https://github.com/Lumarri/GeoBusiness-Workspace/blob/main/backend/pyproject.toml"><img src="assets/editorial/tag-fastapi.svg" height="34" alt="FastAPI"></a>
+  <a href="https://github.com/Lumarri/GeoBusiness-Workspace/blob/main/compose.yaml"><img src="assets/editorial/tag-postgresql.svg" height="34" alt="PostgreSQL"></a>
+  <a href="https://github.com/Lumarri/GeoBusiness-Workspace/blob/main/compose.yaml"><img src="assets/editorial/tag-docker.svg" height="34" alt="Docker"></a>
+  <a href="https://github.com/Lumarri/fisica-dinamica/blob/main/requirements.txt"><img src="assets/editorial/tag-numpy.svg" height="34" alt="NumPy"></a>
+  <a href="https://github.com/Lumarri/fisica-dinamica/blob/main/requirements.txt"><img src="assets/editorial/tag-scipy.svg" height="34" alt="SciPy"></a>
+  <a href="https://github.com/Lumarri/GeoBusiness-Workspace/blob/main/frontend/package.json"><img src="assets/editorial/tag-typescript.svg" height="34" alt="TypeScript"></a>
+  <a href="https://github.com/Lumarri/GeoBusiness-Workspace/blob/main/frontend/package.json"><img src="assets/editorial/tag-react.svg" height="34" alt="React"></a>
+  <a href="https://github.com/Lumarri/Aiocyb/blob/main/pubspec.yaml"><img src="assets/editorial/tag-dart.svg" height="34" alt="Dart"></a>
+  <a href="https://github.com/Lumarri/Aiocyb/blob/main/pubspec.yaml"><img src="assets/editorial/tag-flutter.svg" height="34" alt="Flutter"></a>
 </p>
 
-<details>
-<summary>Leer el perfil en texto</summary>
+## Proyectos
 
-# David · Lumarri
+**[GeoBusiness](https://github.com/Lumarri/GeoBusiness-Workspace)**<br>
+Elige un punto de Lima para ver qué comercios de OpenStreetMap hay alrededor. La API en Python consulta y guarda datos geográficos con PostGIS.
 
-En mis repositorios encontrarás una academia de ciberseguridad, un explorador de comercios de Lima y un laboratorio de física en Python. También desarrollo aplicaciones para aprender y explorar Hyrule.
+**[Aiocyb](https://github.com/Lumarri/Aiocyb)**<br>
+Academia de ciberseguridad para Android. Sus casos de redes, Linux y defensa se pueden resolver sin conexión.
 
-### Proyectos públicos
+**[DYNAMIS 2](https://github.com/Lumarri/fisica-dinamica)**<br>
+Laboratorio de física en Python. Permite variar las condiciones de un péndulo y explorar la transmisión a través de una barrera cuántica.
 
-- [**Aiocyb**](https://github.com/Lumarri/Aiocyb) — Academia sin conexión para aprender redes, Linux y defensa con casos prácticos. Dart · Flutter.
-- [**GeoBusiness**](https://github.com/Lumarri/GeoBusiness-Workspace) — Explora comercios de Lima con datos de OpenStreetMap y consultas por distancia. Python · FastAPI · TypeScript · PostGIS.
-- [**DYNAMIS 2**](https://github.com/Lumarri/fisica-dinamica) — Laboratorio de física para simular péndulos, sistemas caóticos y una barrera cuántica. Python · NumPy · SciPy · PySide6.
-- [**Lumar Academy**](https://github.com/Lumarri/lumar-academy-releases) — Matemáticas, física y computación en Android, con teoría y ejercicios guiados. Este repositorio reúne las versiones y la documentación públicas. El código de la aplicación es privado.
-- [**Atlas de Hyrule**](https://github.com/Lumarri/atlas-de-hyrule) — Guía de Breath of the Wild para localizar tesoros y marcar hallazgos sin conexión. Android · Mapa interactivo.
-- [**ControlWiiv**](https://github.com/Lumarri/ControlWiiv) — Convierte un móvil Android en mando para Cemu con controles táctiles y giroscopio. Dart · Flutter · DSU.
+### Otros proyectos
 
-### Herramientas de los proyectos
+- [Atlas de Hyrule](https://github.com/Lumarri/atlas-de-hyrule) · Mapa de *Breath of the Wild* para localizar tesoros y guardar hallazgos sin conexión.
+- [ControlWiiv](https://github.com/Lumarri/ControlWiiv) · Mando Android para Cemu con controles táctiles y giroscopio.
+- [Lumar Academy](https://github.com/Lumarri/lumar-academy-releases) · Versiones públicas de la aplicación educativa de matemáticas, física y computación.
 
-- **Python y ciencia** · Python · NumPy · SciPy · Matplotlib · PySide6.
-- **APIs y datos** · FastAPI · PostgreSQL · PostGIS · Docker.
-- **Interfaces** · Dart · Flutter · TypeScript · React.
-
-### Áreas de interés
-
-- **Seguridad en la nube (cloud security)** · Identidad, permisos y configuración segura.
-- **Ciberseguridad** · Redes, Linux, criptografía y defensa.
-- **Python** · Automatización, APIs y cálculo científico.
-- **Computación cuántica** · Circuitos, algoritmos y simulación.
-- **Ingeniería de software** · APIs, aplicaciones móviles y de escritorio.
-
-[Ver todos mis repositorios](https://github.com/Lumarri?tab=repositories)
-
-</details>
+[Ver todos los repositorios →](https://github.com/Lumarri?tab=repositories)
