@@ -29,6 +29,24 @@ Uso Python para explorar datos y simular sistemas físicos. En Android, desarrol
   <a href="https://github.com/Lumarri/Aiocyb/blob/main/pubspec.yaml"><img src="assets/editorial/tag-flutter.svg" height="34" alt="Flutter"></a>
 </p>
 
+## GitHub overview
+
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/overview/actividad-movil-oscuro.svg">
+  <source media="(max-width: 767px)" srcset="assets/overview/actividad-movil-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview/actividad-oscuro.svg">
+  <img src="assets/overview/actividad-claro.svg" width="1100" alt="107 contribuciones visibles en GitHub, repartidas en 30 días, del 14 dic 2025 al 13 dic 2026.">
+</picture>
+
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/overview/lenguajes-movil-oscuro.svg">
+  <source media="(max-width: 767px)" srcset="assets/overview/lenguajes-movil-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview/lenguajes-oscuro.svg">
+  <img src="assets/overview/lenguajes-claro.svg" width="1100" alt="Lenguaje principal de los repositorios públicos propios. Dart en 7 de 11, TypeScript en 2 de 11, C++ en 1 de 11, Python en 1 de 11.">
+</picture>
+
+<sub>Datos consultados el 13 dic 2026 · <a href="https://github.com/Lumarri?tab=overview#js-contribution-activity-description">Calendario de GitHub</a> · <a href="https://github.com/Lumarri?tab=repositories">Repositorios públicos</a></sub>
+
 ## Proyectos
 
 **[GeoBusiness](https://github.com/Lumarri/GeoBusiness-Workspace)**<br>

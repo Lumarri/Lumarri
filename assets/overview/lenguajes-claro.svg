@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-labelledby="title desc">
+<title id="title">Distribución de los lenguajes principales</title>
+<desc id="desc">Lenguaje principal de los repositorios públicos propios. Dart en 7 de 11, TypeScript en 2 de 11, C++ en 1 de 11, Python en 1 de 11.</desc>
+<rect x=".6" y=".6" width="838.8" height="188.8" rx="10" fill="#f8f5f6" stroke="#dcd3dc" stroke-width="1.2"/>
+<text x="26" y="32" fill="#282330" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="start">Lenguajes por repositorio</text>
+<text x="26" y="55" fill="#584d61" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Según el lenguaje principal que asigna GitHub.</text>
+<circle cx="111" cy="118" r="48" fill="none" stroke="#ad97dc" stroke-width="15" stroke-dasharray="189.42275 112.17014" stroke-dashoffset="0.00000" transform="rotate(-90 111 118)"><title>Dart · 7 (63,6 %)</title></circle>
+<circle cx="111" cy="118" r="48" fill="none" stroke="#5dada6" stroke-width="15" stroke-dasharray="52.33507 249.25782" stroke-dashoffset="-191.92275" transform="rotate(-90 111 118)"><title>TypeScript · 2 (18,2 %)</title></circle>
+<circle cx="111" cy="118" r="48" fill="none" stroke="#e7b471" stroke-width="15" stroke-dasharray="24.91754 276.67536" stroke-dashoffset="-246.75782" transform="rotate(-90 111 118)"><title>C++ · 1 (9,1 %)</title></circle>
+<circle cx="111" cy="118" r="48" fill="none" stroke="#79a8de" stroke-width="15" stroke-dasharray="24.91754 276.67536" stroke-dashoffset="-274.17536" transform="rotate(-90 111 118)"><title>Python · 1 (9,1 %)</title></circle>
+<text x="111" y="122" fill="#282330" font-family="Georgia,serif" font-size="31" font-weight="500" text-anchor="middle">11</text>
+<text x="111" y="139" fill="#584d61" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle">repos</text>
+<circle cx="236" cy="96" r="4.8" fill="#ad97dc"/>
+<text x="249" y="100" fill="#282330" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="550" text-anchor="start">Dart</text>
+<text x="466" y="100" fill="#584d61" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end">7 · 63,6 %</text>
+<circle cx="236" cy="139" r="4.8" fill="#5dada6"/>
+<text x="249" y="143" fill="#282330" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="550" text-anchor="start">TypeScript</text>
+<text x="466" y="143" fill="#584d61" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end">2 · 18,2 %</text>
+<circle cx="535" cy="96" r="4.8" fill="#e7b471"/>
+<text x="548" y="100" fill="#282330" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="550" text-anchor="start">C++</text>
+<text x="765" y="100" fill="#584d61" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end">1 · 9,1 %</text>
+<circle cx="535" cy="139" r="4.8" fill="#79a8de"/>
+<text x="548" y="143" fill="#282330" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="550" text-anchor="start">Python</text>
+<text x="765" y="143" fill="#584d61" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end">1 · 9,1 %</text>
+<text x="236" y="172" fill="#584d61" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">11 de 13 repositorios públicos con lenguaje identificado.</text>
+</svg>
