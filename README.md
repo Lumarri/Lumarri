@@ -1,5 +1,5 @@
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/editorial/portada-movil-oscura.webp">
+  
   <source media="(max-width: 767px)" srcset="assets/editorial/portada-movil-clara.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/portada-oscura.webp">
   <img src="assets/editorial/portada-clara.webp" width="1200" alt="David · @Lumarri. Software, seguridad y ciencia.">
